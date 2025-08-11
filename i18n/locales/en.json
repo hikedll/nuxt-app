@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "characters": "Characters",
+    "profile": "Profile"
+  },
+  "page": {
+    "title": {
+      "home": "Welcome to MyApp",
+      "about": "About Us",
+      "characters": "Character List",
+      "profile": "User Profile"
+    }
+  }
+}

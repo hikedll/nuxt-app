@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "characters": "角色列表",
+    "profile": "个人资料"
+  },
+  "page": {
+    "title": {
+      "home": "欢迎来到MyApp",
+      "about": "关于我们",
+      "characters": "角色列表",
+      "profile": "用户资料"
+    }
+  }
+}

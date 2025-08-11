@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "about": "会社概要",
+    "characters": "キャラクター一覧",
+    "profile": "プロフィール"
+  },
+  "page": {
+    "title": {
+      "home": "MyAppへようこそ",
+      "about": "会社概要",
+      "characters": "キャラクター一覧",
+      "profile": "ユーザープロフィール"
+    }
+  }
+}
